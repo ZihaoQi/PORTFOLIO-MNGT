@@ -232,7 +232,8 @@ python scheduler.py --mode live --live-trading
 
 **Composite Score** = 40% Fundamental + 30% Momentum + 20% Technical + 10% Macro
 
-**Rebalance**: Monthly, first trading day of month
+**Rebalance**: Monthly, last trading day of the month
+
 **Universe**: US (S&P constituents) + HK (HSI constituents) + EU (Euro Stoxx 50 constituents)
 
 ---
