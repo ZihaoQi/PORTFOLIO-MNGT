@@ -1,0 +1,16 @@
+2026-02-24 01:02:05 | INFO     | system2_arbitrage.arb_engine | Starting live arbitrage monitor | interval=5min | dry_run=True
+2026-02-24 01:02:05 | INFO     | system2_arbitrage.arb_engine | 
+--- Scan #1 at 2026-02-24 01:02:05.966678 ---
+2026-02-24 01:02:05 | INFO     | system2_arbitrage.arb_engine | ============================================================
+2026-02-24 01:02:05 | INFO     | system2_arbitrage.arb_engine | SYSTEM 2: ARBITRAGE ENGINE — Single scan
+2026-02-24 01:02:05 | INFO     | system2_arbitrage.arb_engine | ============================================================
+2026-02-24 01:02:05 | INFO     | system2_arbitrage.arb_engine | Fetching 252-day price matrix for 81 symbols via IBKR...
+2026-02-24 01:04:23 | INFO     | system2_arbitrage.arb_engine | IBKR: fetched 75/81 symbols
+2026-02-24 01:04:23 | INFO     | system2_arbitrage.arb_engine | Price matrix shape after cleaning: (252, 75)
+2026-02-24 01:04:23 | INFO     | system2_arbitrage.arb_engine | Refreshing pair universe...
+2026-02-24 01:04:23 | INFO     | system2_arbitrage.arb_engine | Pairs saved to: /Users/zihaoqi/Dev/trading_system-3/results/cointegrated_pairs.csv (8 pairs)
+2026-02-24 01:04:23 | INFO     | system2_arbitrage.arb_engine | 
+==================================================
+2026-02-24 01:04:23 | INFO     | system2_arbitrage.arb_engine | Signal Summary: 0 actionable signals
+2026-02-24 01:04:23 | INFO     | system2_arbitrage.arb_engine | ==================================================
+2026-02-24 01:04:23 | INFO     | system2_arbitrage.arb_engine | Reached max iterations (1) — stopping

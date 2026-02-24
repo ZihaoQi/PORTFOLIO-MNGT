@@ -1,0 +1,34 @@
+2026-02-24 00:53:16 | INFO     | __main__ | Starting trading system | mode=alpha | dry_run=True
+2026-02-24 00:53:16 | INFO     | __main__ | Engines initialized (dry_run=True)
+2026-02-24 00:53:16 | INFO     | __main__ | === Alpha Only Mode ===
+2026-02-24 00:53:16 | INFO     | __main__ | --- Alpha Engine: Monthly Rebalance ---
+2026-02-24 00:53:16 | ERROR    | __main__ | Alpha rebalance failed: AlphaEngine.run() got an unexpected keyword argument 'fetch_price_data'
+Traceback (most recent call last):
+  File "/Users/zihaoqi/Dev/trading_system-3/scheduler.py", line 127, in run_alpha_rebalance
+    portfolio = alpha_engine.run(fetch_price_data=True)
+TypeError: AlphaEngine.run() got an unexpected keyword argument 'fetch_price_data'
+2026-02-24 00:54:13 | INFO     | __main__ | Starting trading system | mode=alpha | dry_run=True
+2026-02-24 00:54:13 | INFO     | __main__ | Engines initialized (dry_run=True)
+2026-02-24 00:54:13 | INFO     | __main__ | === Alpha Only Mode ===
+2026-02-24 00:54:13 | INFO     | __main__ | --- Alpha Engine: Monthly Rebalance ---
+2026-02-24 00:59:57 | INFO     | __main__ | Alpha rebalance complete. 0 positions selected.
+2026-02-24 00:59:57 | INFO     | __main__ | [DRY RUN] No trades executed
+2026-02-24 01:02:05 | INFO     | __main__ | Starting trading system | mode=arb | dry_run=True
+2026-02-24 01:02:05 | INFO     | __main__ | Engines initialized (dry_run=True)
+2026-02-24 01:02:05 | INFO     | __main__ | === Arbitrage Only Mode ===
+2026-02-24 01:27:14 | INFO     | __main__ | Starting trading system | mode=once | dry_run=True
+2026-02-24 01:27:14 | INFO     | __main__ | Engines initialized (dry_run=True)
+2026-02-24 01:27:14 | INFO     | __main__ | === Single Run Mode ===
+2026-02-24 01:27:14 | INFO     | __main__ | --- Daily Macro Check ---
+2026-02-24 01:27:14 | INFO     | __main__ | Current regime: Risk-On Growth
+2026-02-24 01:27:14 | INFO     | __main__ | Preferred sectors: ['Technology', 'Consumer Discretionary', 'Industrials']
+2026-02-24 01:27:14 | INFO     | __main__ | Avoid sectors: ['Utilities', 'Consumer Staples']
+2026-02-24 01:27:14 | INFO     | __main__ | --- Alpha Engine: Monthly Rebalance ---
+2026-02-24 02:11:44 | INFO     | __main__ | Alpha rebalance complete. 0 positions selected.
+2026-02-24 02:11:44 | INFO     | __main__ | [DRY RUN] No trades executed
+2026-02-24 02:11:44 | DEBUG    | __main__ | Markets closed — skipping arb scan
+2026-02-24 02:11:44 | INFO     | __main__ | === Single run complete ===
+2026-02-24 16:57:41 | INFO     | __main__ | Starting trading system | mode=alpha | dry_run=True
+2026-02-24 16:57:41 | INFO     | __main__ | Engines initialized (dry_run=True)
+2026-02-24 16:57:41 | INFO     | __main__ | === Alpha Only Mode ===
+2026-02-24 16:57:41 | INFO     | __main__ | --- Alpha Engine: Monthly Rebalance ---

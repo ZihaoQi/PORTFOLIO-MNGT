@@ -1,0 +1,24 @@
+2026-02-24 00:54:13 | INFO     | system1_alpha.alpha_engine | ============================================================
+2026-02-24 00:54:13 | INFO     | system1_alpha.alpha_engine | SYSTEM 1: ALPHA ENGINE — Starting run
+2026-02-24 00:54:13 | INFO     | system1_alpha.alpha_engine | ============================================================
+2026-02-24 00:54:13 | WARNING  | system1_alpha.alpha_engine | US_UNIVERSE is 'SPY' (ETF). For production, replace with actual constituent list.
+2026-02-24 00:54:13 | INFO     | system1_alpha.alpha_engine | Universe size: 75 symbols
+2026-02-24 00:54:13 | INFO     | system1_alpha.alpha_engine | Running fundamental screen on 75 symbols...
+2026-02-24 00:58:32 | INFO     | system1_alpha.alpha_engine | Quality filters: 75 → 75 stocks
+2026-02-24 00:58:35 | INFO     | system1_alpha.alpha_engine | Macro regime: Risk-On Growth
+2026-02-24 00:58:35 | INFO     | system1_alpha.alpha_engine | Fetching 1-year price data from IBKR...
+2026-02-24 00:59:57 | WARNING  | system1_alpha.alpha_engine | No stocks passed portfolio construction filters
+2026-02-24 01:27:14 | INFO     | system1_alpha.alpha_engine | ============================================================
+2026-02-24 01:27:14 | INFO     | system1_alpha.alpha_engine | SYSTEM 1: ALPHA ENGINE — Starting run
+2026-02-24 01:27:14 | INFO     | system1_alpha.alpha_engine | ============================================================
+2026-02-24 01:27:14 | INFO     | system1_alpha.alpha_engine | Universe size: 592 symbols
+2026-02-24 01:27:14 | INFO     | system1_alpha.alpha_engine | Running fundamental screen on 592 symbols...
+2026-02-24 02:00:37 | INFO     | system1_alpha.alpha_engine | Quality filters: 592 → 592 stocks
+2026-02-24 02:00:37 | INFO     | system1_alpha.alpha_engine | Macro regime: Risk-On Growth
+2026-02-24 02:00:37 | INFO     | system1_alpha.alpha_engine | Fetching 1-year price data from IBKR...
+2026-02-24 02:11:44 | WARNING  | system1_alpha.alpha_engine | No stocks passed portfolio construction filters
+2026-02-24 16:57:41 | INFO     | system1_alpha.alpha_engine | ============================================================
+2026-02-24 16:57:41 | INFO     | system1_alpha.alpha_engine | SYSTEM 1: ALPHA ENGINE — Starting run
+2026-02-24 16:57:41 | INFO     | system1_alpha.alpha_engine | ============================================================
+2026-02-24 16:57:41 | INFO     | system1_alpha.alpha_engine | Universe size: 592 symbols
+2026-02-24 16:57:41 | INFO     | system1_alpha.alpha_engine | Running fundamental screen on 592 symbols...
